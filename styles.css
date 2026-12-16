@@ -332,3 +332,11 @@ img.foto { width: 100%; height: auto; border-radius: 16px; background: var(--pap
 .hl { padding: 0 .08em; border-radius: 0; background: linear-gradient(transparent 58%, var(--hlc) 58%, var(--hlc) 94%, transparent 94%) !important; }
 .hl--1 { --hlc: #F2BBA8; } .hl--2 { --hlc: #A9D6BF; } .hl--3 { --hlc: #BFD0EA; }
 @media (prefers-color-scheme: dark) { .hl--1 { --hlc: #7A3E2E; } .hl--2 { --hlc: #2F5A45; } .hl--3 { --hlc: #34507A; } }
+
+/* Hero com foto */
+.abertura__ilustra { padding: 0; background: none; }
+.abertura__foto { width: 100%; height: auto; aspect-ratio: 5 / 4; object-fit: cover; border-radius: 36px; display: block; position: relative; z-index: 1; }
+.abertura__ilustra figcaption { margin-top: .6rem; font-size: .78rem; color: var(--tinta-suave); }
+.abertura__ilustra .forma--circ, .abertura__ilustra .forma--quad { z-index: 2; }
+.abertura__ilustra .forma--meia { z-index: 0; bottom: auto; top: -6%; left: 12%; border-radius: 999px 999px 0 0; }
+.galeria__item small { color: var(--tinta-suave); font-size: .78rem; }

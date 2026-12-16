@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#D3EADF"/><circle cx="1020" cy="140" r="60" fill="#EDC96B"/><rect y="660" width="1200" height="140" fill="#C6CAD6"/><rect y="640" width="1200" height="24" fill="#FBF6EC"/>
-<rect x="260" y="220" width="680" height="420" fill="#FBF6EC" stroke="#2B3550" stroke-width="3"/><rect x="240" y="190" width="720" height="40" fill="#2B3550"/>
-<rect x="330" y="260" width="540" height="60" rx="6" fill="#B8452C"/><text x="600" y="300" font-family="Georgia, serif" font-size="30" fill="#FFFFFF" text-anchor="middle">Clínica Elaine Ribeiro</text>
-<rect x="520" y="400" width="160" height="240" rx="6" fill="#EDC96B" stroke="#2B3550" stroke-width="3"/><circle cx="650" cy="520" r="7" fill="#2B3550"/>
-<g stroke="#2B3550" stroke-width="3" fill="#FFF3D1"><rect x="320" y="400" width="140" height="140" rx="6"/><rect x="740" y="400" width="140" height="140" rx="6"/><path d="M390 400v140M320 470h140M810 400v140M740 470h140" fill="none"/></g>
-<path d="M150 640V520" stroke="#2B3550" stroke-width="10"/><circle cx="150" cy="480" r="70" fill="#7DB39A"/><path d="M1060 640V540" stroke="#2B3550" stroke-width="10"/><circle cx="1060" cy="500" r="60" fill="#7DB39A"/></svg>
