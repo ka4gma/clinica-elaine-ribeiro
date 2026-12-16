@@ -270,3 +270,24 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .ficticio.bloco { max-width: 58ch; }
 .aviso-rascunho { max-width: none; margin: 0; padding: .5rem 1rem; text-align: center; font-size: .85rem; background: var(--tinta); color: var(--papel); }
 .sobre__texto .ficticio, .pessoa--destaque .ficticio { margin-top: 1.25rem; }
+
+/* Imagens e elementos */
+img.foto { width: 100%; height: auto; border-radius: 16px; background: var(--papel); }
+.galeria__item img.foto { aspect-ratio: 3 / 2; object-fit: cover; }
+.monograma { aspect-ratio: 1; width: 100%; border-radius: 22px; background: var(--c); display: grid; place-items: center; }
+.monograma span { font: 500 clamp(1.8rem, 4vw, 2.8rem)/1 var(--serif); color: #2B3550; }
+.monograma--g { border-radius: 28px; }
+.equipe .monograma { max-width: 220px; }
+.area__num { display: flex; flex-direction: column; gap: .5rem; }
+.area__ic { width: 34px; height: 34px; fill: none; stroke: var(--argila); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.secao, .abertura { position: relative; overflow: hidden; }
+.deco { position: absolute; width: clamp(70px, 9vw, 120px); height: auto; pointer-events: none; opacity: .9; }
+.deco--areas { right: 4%; top: 3rem; }
+.deco--visita { right: 6%; top: 2.5rem; }
+.deco--espaco { left: 2%; bottom: 1rem; opacity: .7; }
+.deco--hor { right: 5%; top: 3rem; }
+.secao .wrap { position: relative; }
+@media (max-width: 640px) { .deco { width: 64px; top: 1.25rem !important; right: 1rem; } .deco--espaco { display: none; } }
+@media (prefers-color-scheme: dark) { .deco { opacity: .35; } }
+.area .ficticio { grid-column: 3; }
+@media (max-width: 860px) { .area .ficticio { grid-column: 2; } }
