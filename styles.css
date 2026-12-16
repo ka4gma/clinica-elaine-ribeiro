@@ -3,20 +3,20 @@
 @font-face { font-family: "Atkinson Fallback"; src: local("Arial"); size-adjust: 101%; }
 
 :root {
-  --papel: #F6F1E9;
-  --papel-claro: #FCFAF6;
-  --tinta: #1E3A3A;
-  --tinta-suave: #3F5856;
-  --salvia: #C9D3C0;
-  --salvia-forte: #8FA48A;
-  --areia: #E8DDCB;
-  --areia-forte: #D9C7A8;
-  --argila: #A44A2A;
-  --argila-escura: #8A3B20;
+  --papel: #FBF6EC;
+  --papel-claro: #FFFDF8;
+  --tinta: #2B3550;
+  --tinta-suave: #535C76;
+  --salvia: #D3EADF;
+  --salvia-forte: #7DB39A;
+  --areia: #F7E9BE;
+  --areia-forte: #EDC96B;
+  --argila: #B8452C;
+  --argila-escura: #97361F;
   --sobre-acao: #FFFFFF;
-  --luz: #FBF3DE;
-  --linha: rgba(30, 58, 58, .18);
-  --marcador: #8A3B20;
+  --luz: #FFF3D1;
+  --linha: rgba(43, 53, 80, .16);
+  --marcador: #9A3B22;
 
   --serif: "Literata", "Literata Fallback", Georgia, serif;
   --sans: "Atkinson Hyperlegible Next", "Atkinson Fallback", Arial, sans-serif;
@@ -28,20 +28,20 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --papel: #16201F;
-    --papel-claro: #1D2A29;
-    --tinta: #EDE6DA;
-    --tinta-suave: #C3C9C0;
-    --salvia: #2C3B35;
-    --salvia-forte: #6F8A72;
-    --areia: #2A2A24;
-    --areia-forte: #6B5C45;
-    --argila: #C9683F;
-    --argila-escura: #B45A34;
-    --sobre-acao: #1A1310;
-    --luz: #26302B;
-    --linha: rgba(237, 230, 218, .2);
-    --marcador: #E39B78;
+    --papel: #171C2B;
+    --papel-claro: #1F2537;
+    --tinta: #EEEAE0;
+    --tinta-suave: #C6CAD6;
+    --salvia: #24392F;
+    --salvia-forte: #6FA58C;
+    --areia: #352F22;
+    --areia-forte: #8F7640;
+    --argila: #F08A6B;
+    --argila-escura: #E2775A;
+    --sobre-acao: #1A0F0B;
+    --luz: #22293A;
+    --linha: rgba(238, 234, 224, .2);
+    --marcador: #F2A88E;
   }
 }
 
@@ -168,7 +168,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .agenda::before { content: ""; position: absolute; left: 4%; right: 4%; top: 3.1rem; border-top: 2px solid var(--tinta); opacity: .35; }
 .cartao {
   position: relative; background: var(--papel-claro); border: 1.5px solid var(--tinta);
-  border-radius: 14px; padding: 1.5rem 1.4rem 1.6rem; display: flex; flex-direction: column; gap: .9rem;
+  border-radius: 22px; padding: 1.5rem 1.4rem 1.6rem; display: flex; flex-direction: column; gap: .9rem;
 }
 .cartao::before { content: ""; position: absolute; top: -9px; left: 50%; width: 14px; height: 14px; margin-left: -7px; background: var(--tinta); border-radius: 3px; }
 .cartao__num { font: 500 3.2rem/1 var(--serif); color: var(--argila); }
@@ -257,7 +257,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 /* WhatsApp fixo no celular */
 .flutuante { display: none; }
 @media (max-width: 640px) {
-  .flutuante { display: flex; position: fixed; left: 1rem; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom)); z-index: 60; box-shadow: 0 4px 14px rgba(30, 58, 58, .18); }
+  .flutuante { display: flex; position: fixed; left: 1rem; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom)); z-index: 60; box-shadow: 0 4px 14px rgba(43, 53, 80, .18); }
 }
 
 @media (prefers-reduced-motion: reduce) {
