@@ -291,3 +291,17 @@ img.foto { width: 100%; height: auto; border-radius: 16px; background: var(--pap
 @media (prefers-color-scheme: dark) { .deco { opacity: .35; } }
 .area .ficticio { grid-column: 3; }
 @media (max-width: 860px) { .area .ficticio { grid-column: 2; } }
+
+/* Fotos ilustrativas */
+.faixa-fotos { padding: 0 0 clamp(4rem, 8vw, 6rem); }
+.faixa-fotos__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.faixa-fotos__grid figure:nth-child(2) { margin-top: 3rem; }
+.faixa-fotos figure, .sobre__foto { margin: 0; }
+.faixa-fotos img, .sobre__foto img { width: 100%; height: auto; border-radius: 22px; background: var(--areia); }
+.faixa-fotos figcaption, .sobre__foto figcaption { margin-top: .5rem; font-size: .78rem; color: var(--tinta-suave); }
+.sobre__foto { margin-top: 2rem; }
+@media (max-width: 760px) {
+  .faixa-fotos__grid { grid-template-columns: repeat(3, 70%); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .5rem; }
+  .faixa-fotos__grid figure { scroll-snap-align: start; }
+  .faixa-fotos__grid figure:nth-child(2) { margin-top: 0; }
+}
