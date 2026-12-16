@@ -305,3 +305,30 @@ img.foto { width: 100%; height: auto; border-radius: 16px; background: var(--pap
   .faixa-fotos__grid figure { scroll-snap-align: start; }
   .faixa-fotos__grid figure:nth-child(2) { margin-top: 0; }
 }
+
+/* Hero chamativo — cor e forma, sem movimento automático */
+.abertura { background: var(--areia); }
+.abertura h1 { font-size: clamp(2.6rem, 6vw, 5rem); line-height: 1.08; }
+.hl { padding: 0 .18em; border-radius: .25em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.hl--1 { background: #F6D6CB; }
+.hl--2 { background: var(--salvia); }
+.hl--3 { background: #D9E2F0; }
+@media (prefers-color-scheme: dark) { .hl--1 { background: #5A3328; } .hl--3 { background: #2A3B5A; } }
+.abertura .lead { color: var(--tinta); }
+.abertura__ilustra { position: relative; background: var(--salvia); border-radius: 36px; padding: clamp(1.25rem, 3vw, 2.5rem); }
+.forma { position: absolute; pointer-events: none; transition: transform 240ms ease; }
+.forma--circ { width: 22%; aspect-ratio: 1; border-radius: 50%; background: var(--argila); top: -7%; right: -5%; }
+.forma--meia { width: 26%; aspect-ratio: 2 / 1; border-radius: 999px 999px 0 0; background: var(--areia-forte); bottom: -2px; left: 8%; }
+.forma--quad { width: 12%; aspect-ratio: 1; border-radius: 10px; background: #D9E2F0; left: -5%; top: 22%; transform: rotate(12deg); }
+.abertura__ilustra:hover .forma--circ { transform: translate(-6px, 6px); }
+.abertura__ilustra:hover .forma--quad { transform: rotate(0deg); }
+.selo { position: absolute; z-index: 2; left: -1.25rem; bottom: 18%; width: 6.5rem; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; text-align: center; background: var(--tinta); color: var(--papel); font: 600 .85rem/1.2 var(--sans); transform: rotate(-10deg); }
+.abertura .btn--sec { background: var(--papel-claro); }
+@media (max-width: 860px) {
+  .abertura__ilustra { margin: 1rem .75rem 0; }
+  .selo { width: 5rem; font-size: .72rem; left: -.5rem; }
+}
+.abertura h1 { line-height: 1.12; }
+.hl { padding: 0 .08em; border-radius: 0; background: linear-gradient(transparent 58%, var(--hlc) 58%, var(--hlc) 94%, transparent 94%) !important; }
+.hl--1 { --hlc: #F2BBA8; } .hl--2 { --hlc: #A9D6BF; } .hl--3 { --hlc: #BFD0EA; }
+@media (prefers-color-scheme: dark) { .hl--1 { --hlc: #7A3E2E; } .hl--2 { --hlc: #2F5A45; } .hl--3 { --hlc: #34507A; } }
